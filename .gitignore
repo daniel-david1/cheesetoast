@@ -1,0 +1,11 @@
+# OS
+.DS_Store
+
+# Full-resolution PNG sources (kept local only — keeps the repo/deploy lean)
+01-street-israeli/images/src/
+teaser/**/src/
+
+# Local env
+.env
+.env.local
+.vercel
